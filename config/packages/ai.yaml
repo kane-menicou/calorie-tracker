@@ -7,4 +7,4 @@ ai:
         default:
             model:
                 class: 'Symfony\AI\Platform\Bridge\OpenAi\Gpt'
-                name: !php/const Symfony\AI\Platform\Bridge\OpenAi\Gpt::GPT_5
+                name: !php/const Symfony\AI\Platform\Bridge\OpenAi\Gpt::GPT_4

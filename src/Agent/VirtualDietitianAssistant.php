@@ -152,7 +152,7 @@ min (number) – Lowest plausible calorie count.
 
 max (number) – Highest plausible calorie count.
 
-questions (optional, array) – Up to two clarifying questions, each as an object:
+questions (optional, array) – Up to five clarifying questions, each as an object:
 
 question (string) – Short, clear, phrased for a slider input.
 
