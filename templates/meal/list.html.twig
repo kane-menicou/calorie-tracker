@@ -1,0 +1,22 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <h1>Meals</h1>
+    {% for day, daysMeals in meals %}
+        <h2>{{ day }}</h2>
+        <table class="table--alt-row">
+            <tr>
+                <th>Name</th>
+                <th>Kcal</th>
+                <th>Eaten</th>
+            </tr>
+            {% for meal in daysMeals %}
+                <tr>
+                    <td>{{ meal.name }}</td>
+                    <td>{{ meal.calories }}</td>
+                    <td>{{ meal.eatenAt|date }}</td>
+                </tr>
+            {% endfor %}
+        </table>
+    {% endfor %}
+{% endblock %}

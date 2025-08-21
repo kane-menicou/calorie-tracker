@@ -1,0 +1,10 @@
+{% extends 'base.html.twig' %}
+
+{% block body %}
+    <div class="hero-form">
+        {{ form_start(form) }}
+        {{ form_rest(form) }}
+        <input type="submit" />
+        {{ form_end(form) }}
+    </div>
+{% endblock %}

@@ -1,0 +1,82 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap');
+
+
+body {
+    background-color: #060912;
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+}
+
+.hero-form {
+    margin: 100px auto 0;
+    max-width: 600px;
+
+    label {
+        font-size: 4rem;
+        margin-bottom: 40px;
+    }
+
+    label, input, textarea {
+        display: block;
+    }
+
+    textarea {
+        width: 100%;
+        font-size: 1rem;
+    }
+
+    label {
+        text-align: center;
+    }
+
+    input, textarea {
+        background-color: oklch(21% .034 264.665);
+        color: #fff;
+        border-radius: 0.4rem;
+        padding: 0.6rem;
+    }
+}
+
+table.table--alt-row {
+    border-collapse: separate; /* Important: allows border-radius to work */
+    border-spacing: 0;
+    border-radius: 0.4rem; /* Adjust radius as needed */
+    overflow: hidden; /* Clips child backgrounds */
+
+    th {
+        background-color: #FF4D6D;
+        text-align: left;
+    }
+
+    th, td {
+        padding: 1rem;
+    }
+
+    tr:nth-child(odd) td {
+        background-color: #1A1F2A;
+    }
+
+    tr:nth-child(even) td {
+        background-color: #2A303C;
+    }
+
+    tr:first-child th:first-child {
+        border-top-left-radius: 0.4rem;
+    }
+    tr:first-child th:last-child {
+        border-top-right-radius: 0.4rem;
+    }
+
+    tr:last-child td:first-child {
+        border-bottom-left-radius: 0.4rem;
+    }
+    tr:last-child td:last-child {
+        border-bottom-right-radius: 0.4rem;
+    }
+}
